@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/aladin</item>
+        <item>@font/allan</item>
+        <item>@font/almendra_display</item>
+        <item>@font/almendra_sc</item>
+        <item>@font/amatica_sc</item>
+        <item>@font/calligraffitti</item>
+        <item>@font/inder</item>
+        <item>@font/indie_flower</item>
+        <item>@font/instrument_serif</item>
+        <item>@font/inter</item>
+        <item>@font/rubik_moonrocks</item>
+        <item>@font/swanky_and_moo_moo</item>
+        <item>@font/the_girl_next_door</item>
+        <item>@font/windsong</item>
+        <item>@font/zhi_mang_xing</item>
+    </array>
+</resources>
